@@ -1,0 +1,17 @@
+{
+ "name": "ua_simplenet",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9387,
+ "chance": 0.5,
+ "first10_loss": 0.37221,
+ "last10_loss": 0.00389,
+ "gpu_h": 0.028,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 08:15",
+ "notes": "SimpleNet (Liu et al. 2023): layer2 + layer3 (3x3 local aggregation), linear feature adaptor, Gaussian feature noise (std 0.5 x feature std) as synthetic anomalies, 2-layer discriminator with truncated L1 (th 0.5); score = max over positions of -D; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
